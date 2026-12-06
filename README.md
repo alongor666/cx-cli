@@ -77,6 +77,8 @@ curl -s -X POST "http://127.0.0.1:8788/mcp/<同令牌>" -H 'content-type: applic
 
 生产部署（VPS 常驻 + nginx 反代 + 专用账号 PAT）见部署 runbook；数据身份仍由 `cx login` 的 PAT 决定，行级权限 / 审计 / 限流与 Web 端同源。
 
+VPS 运维已提供主机侧 mihomo 时，与主机共享网络命名空间的服务可按需为获授权的外部依赖配置 HTTP `http://127.0.0.1:7890` 或 SOCKS5 `socks5h://127.0.0.1:7890`。该回环地址供服务端客户端使用。启用前从实际部署环境验证目标请求，原有 MCP 入站反代及内网 API 沿用各自配置。
+
 ## 仓库内开发运行
 
 ```bash
