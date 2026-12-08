@@ -48,6 +48,7 @@
     "README.md"
   ],
   "overrides": {
+    "cross-spawn": "7.1.1",
     "tinypool": ">=2.1.2 <3",
     "undici": ">=6.29.1 <7",
     "zod": "4.6.6"
